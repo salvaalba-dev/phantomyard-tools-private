@@ -133,32 +133,82 @@ adapter or presentation. **Both automations remain incomplete:** Pepa's AU
 organization matrix and Alma's ALMAPONIA project matrix. Publishing projection
 generation 26 and deploying the reader do not generate or publish either matrix.
 
-Before activation:
+Task review: 2026-11-28. Item 1 is the active workstream in the operator's
+**Verify policy publication lifecycle** chat. This update reconciles its recent
+reported results and offline review artifacts; it is not a new live-host check.
+Continue that workstream rather than starting a parallel implementation.
 
-1. Establish the authoritative organization-policy publication/consumer lifecycle.
-   The [committed-policy reader contract](../phantomview/COMMITTED_POLICY_READER.md)
-   coordinates tools/viewer candidates, binds authority to a committed revision
-   and holds a shared lock through delivery. Confirm its actual review,
-   publication, privileged integration and installation status. A reader migration
-   alone does not prove it deployed. Account for writers that do not share a lock.
-2. Connect each supported real ingestion/completion path to authenticated native
-   version evidence, the correct organization/project scope, publisher, previous
-   matrix and protected destination. Keep Alma's ALMAPONIA identifier allocation
-   and existing identifiers; do not duplicate registrations.
-3. Generate faithful operational tables and counts, reconcile existing manual
-   content, and preserve prior versions/history. An appended generated section
-   or a successful document index alone is insufficient.
-4. Publish with durable upload identity, idempotent retries and interruption
-   recovery, then update the viewer binding atomically.
-5. Verify every fact in the exact matrix bytes against current recipient
-   authority, including facts absent from the native manifest. Agent access or
-   a category match alone establishes neither recipient access nor full coverage.
-   Test authorized delivery, cross-scope and incomplete-coverage denial,
-   revocation during delivery and safe retention of prior versions.
+| Task | Current state | Remaining work / completion evidence |
+|---|---|---|
+| 1. Verify shared organization policy | **In progress: offline verification advanced; production lifecycle not yet accepted.** | Complete exact broker-startup reproduction, reconcile source/copies and all writers/consumers, resolve inventory-expiry approval, then obtain reviewed installation and acceptance evidence. |
+| 2. Connect real ingestion | **Pending integration for each scope.** | Bind a supported real completion to exact native versions, organization/project scope, authenticated publisher, prior matrix and protected destination. Indexing alone is not completed processing. |
+| 3. Generate complete matrices | **Local candidates are incomplete.** | Reconcile candidates with current source and existing operational matrices; update all required tables/counts while preserving identifiers, relevant manual content and version history. An appended section is insufficient. |
+| 4. Publish without duplicates | **Publication/recovery candidates are not established as operational integrations.** | Prove durable upload identity, idempotent retry, interrupted-operation recovery and atomic viewer binding on each supported path. |
+| 5. Verify recipient permissions and activate | **Final end-to-end acceptance pending for both scopes.** | Check every fact in exact matrix bytes against current recipient authority, including facts absent from the native manifest; test cross-scope denial, incomplete coverage, revocation during delivery and authorized activation. |
 
-Acceptance requires a verified end-to-end run for **each** scope, retry without
-duplicates and recovery from interruption. Review production activation
-separately; do not expand permissions or modify PhantomBot to infer completion.
+### Task 1: evidence already obtained
+
+- Export batch 4 matched its separately supplied SHA-256 and all 2,773 manifest
+  entries; the snapshot's matrix-release binding, six row-source fingerprints
+  and twelve bundled dependency wheels were verified.
+- Earlier disposable Linux rehearsals restored the archived unit/enablement
+  configuration and protected pre-publication policy/configuration state.
+  Recovery refused unsafe receipt/pending/lock conditions as expected. These are
+  isolated restoration results, not a claim that an activated committed-policy
+  protocol can be disabled by restoring an empty lock.
+- An isolated HTTP → reader → Unix socket → broker rehearsal returned permitted
+  rows and rejected missing/stale sessions and an incorrect peer identity.
+  Simulated Drive denial hid rows; taking either relevant lock exclusively
+  blocked delivery, which resumed after release.
+
+The HTTP trial used fixture browser sessions, a simulated Drive boundary and a
+lab-only service override. It verifies the archived delivery path within that
+scope, not external authentication, real Drive authorization or the exact
+production broker startup. Neither this trial nor PR #73 proves the shared
+committed-policy publication lifecycle installed or accepted.
+
+### Task 1: immediate blockers and next action
+
+1. Obtain the fifth private export from the **same snapshot**, containing the
+   complete selected broker release and its exact Python environment, including
+   local modules, symlinks/hardlinks, package metadata, native extensions and
+   interpreter provenance. Retain numeric ownership, modes, timestamps and
+   per-entry/archive hashes. Include only the metadata and approved tool-code
+   evidence needed for the simulated provider subprocess; exclude credentials
+   and full persona profiles. Do not publish these exports in this repository.
+2. Verify that export and repeat disposable Linux socket activation using the
+   archived service command **without the previous lab-only override**. Recheck
+   relevant delivery, refusal and lock/recovery behavior using the exact startup.
+3. Close the policy reconciliation review without dropping existing declared
+   tool grants. Inventory expiry remains an explicit operator decision; an unset
+   candidate value is not an approved lifetime. Verify the live common-lock
+   identity/link metadata before any later authorized intervention.
+4. Confirm publication/review, exact installed modules/configuration, coordinated
+   writer closure and consumer freshness against the
+   [committed-policy reader contract](../phantomview/COMMITTED_POLICY_READER.md).
+   A shared lock cannot serialize writers that bypass it, and a merged candidate
+   does not establish installed behavior. Complete the disposable maintenance
+   and recovery rehearsal, then seek the required installation authorization.
+   Keep production receipt bootstrap and acceptance separate from offline tests.
+
+Do not restart earlier export requests already satisfied by batches 1–4. Do not
+repeat generation 26, the PR #12 cutover or the PR #73 deployment. Preserve
+existing local work, operational grants and recovery material.
+
+### Tasks 2–5: common acceptance conditions
+
+Keep Pepa's AU organization scope separate from Alma's ALMAPONIA project scope,
+and preserve Alma's ALMAPONIA identifier allocation without duplicate
+registrations. A live v25 matrix read proves existing delivery, not automatic
+generation/publication. Do not mark either automation complete until a supported
+real ingestion produces its verified matrix version, retry causes no duplicates,
+interruption recovers safely, and recipient authorization survives the tested
+policy/revocation transitions.
+
+A category match or an agent's permissions alone establishes neither recipient
+access nor complete content coverage. Retain previous versions and perform final
+activation only after separate review/authorization. Do not expand permissions,
+modify PhantomBot or process the deferred Pronisa material as a shortcut.
 
 ## Resume without reconstructing every chat
 
